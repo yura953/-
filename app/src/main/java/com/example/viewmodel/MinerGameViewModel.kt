@@ -213,8 +213,13 @@ class MinerGameViewModel(application: Application) : AndroidViewModel(applicatio
         )
     }
 
+    fun saveNow() {
+        persistCurrentState()
+    }
+
     private fun persistCurrentState() {
         val snap = _uiState.value
+        if (snap.isLoading) return
         viewModelScope.launch {
             repository.saveProgress(
                 PlayerProgressEntity(
