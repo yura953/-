@@ -1,0 +1,6 @@
+{
+  "name": "Майнер ПК",
+  "description": "2D-игра про сборку и апгрейд ПК для майнинга криптовалюты: от ПК 2013 года до фермы с 20x RTX 5090.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
